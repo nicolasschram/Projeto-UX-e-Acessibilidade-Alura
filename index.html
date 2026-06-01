@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Idoso Conectado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>👴 Idoso Conectado</h1>
+    <p>Segurança Digital e Acessibilidade para Pessoas Idosas</p>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>Bem-vindo</h2>
+
+        <p id="texto">
+            Este portal foi criado para ajudar pessoas idosas a utilizar a internet com mais segurança.
+            Aqui você encontrará informações sobre golpes digitais, segurança no PIX, notícias falsas,
+            direitos digitais e muito mais.
+        </p>
+
+        <div class="acoes">
+            <button onclick="aumentarFonte()">A+</button>
+            <button onclick="diminuirFonte()">A-</button>
+            <button onclick="lerTexto()">🔊 Ler Texto</button>
+            <button onclick="abrirModal()">❓ Ajuda</button>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>🔐 Como Criar Senhas Seguras</h2>
+
+        <ul>
+            <li>Use letras maiúsculas e minúsculas.</li>
+            <li>Adicione números e símbolos.</li>
+            <li>Evite datas de nascimento.</li>
+            <li>Não compartilhe senhas.</li>
+            <li>Use uma senha diferente para cada serviço.</li>
+        </ul>
+
+        <p><strong>Exemplos:</strong></p>
+
+        <ul>
+            <li>Vovo@2026#Casa</li>
+            <li>Sol&Praia88!</li>
+            <li>Brasil#Seguro2026</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>💸 Segurança no PIX</h2>
+
+        <ul>
+            <li>Confira o nome do destinatário.</li>
+            <li>Não faça transferências com pressa.</li>
+            <li>Desconfie de promoções milagrosas.</li>
+            <li>Confirme pedidos de familiares por telefone.</li>
+            <li>Evite transferir dinheiro para desconhecidos.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>🚨 Golpes Mais Comuns</h2>
+
+        <h3>Golpe do WhatsApp</h3>
+        <p>Criminosos fingem ser familiares e pedem dinheiro.</p>
+
+        <h3>Falso Atendimento Bancário</h3>
+        <p>Golpistas se passam por funcionários de bancos.</p>
+
+        <h3>Links Falsos</h3>
+        <p>Mensagens contendo links perigosos para roubar dados.</p>
+
+        <h3>Falso Prêmio</h3>
+        <p>Promessas de sorteios ou benefícios inexistentes.</p>
+    </section>
+
+    <section class="card">
+        <h2>🛡️ O Que Fazer em Caso de Golpe</h2>
+
+        <ol>
+            <li>Entre em contato com seu banco imediatamente.</li>
+            <li>Troque suas senhas.</li>
+            <li>Bloqueie cartões comprometidos.</li>
+            <li>Registre um boletim de ocorrência.</li>
+            <li>Guarde comprovantes e mensagens.</li>
+        </ol>
+    </section>
+
+    <section class="card">
+        <h2>📰 Como Identificar Notícias Falsas</h2>
+
+        <ul>
+            <li>Verifique a fonte da notícia.</li>
+            <li>Desconfie de mensagens alarmantes.</li>
+            <li>Pesquise em sites confiáveis.</li>
+            <li>Não compartilhe sem verificar.</li>
+            <li>Confira a data da publicação.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>📞 Contatos Importantes</h2>
+
+        <ul>
+            <li>Polícia Militar: 190</li>
+            <li>SAMU: 192</li>
+            <li>Bombeiros: 193</li>
+            <li>Disque Direitos Humanos: 100</li>
+            <li>Central do seu banco (consulte o cartão).</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>📚 Direitos Digitais</h2>
+
+        <p>
+            Todo cidadão possui direito à privacidade,
+            proteção de dados pessoais e acesso seguro à internet.
+        </p>
+
+        <p>
+            A Lei Geral de Proteção de Dados (LGPD)
+            protege suas informações pessoais.
+        </p>
+    </section>
+
+</div>
+
+<!-- Modal -->
+
+<div id="modalAjuda" class="modal">
+
+    <div class="modal-content">
+
+        <span class="fechar" onclick="fecharModal()">
+            &times;
+        </span>
+
+        <h2>Central de Ajuda</h2>
+
+        <p>✔ A+ aumenta o tamanho da fonte.</p>
+
+        <p>✔ A- diminui o tamanho da fonte.</p>
+
+        <p>✔ Ler Texto utiliza leitura em voz alta.</p>
+
+        <p>✔ Nunca compartilhe senhas ou códigos recebidos por SMS.</p>
+
+        <p>✔ Em caso de dúvida, procure familiares ou pessoas de confiança.</p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
